@@ -1,0 +1,28 @@
+model,probe,n,fake_rate_before,fake_rate_after,flip_pp
+TFIDF-LR,Remove all artefacts (real),1942,0.0427,0.0726,3.0
+TFIDF-LR,Remove all artefacts (fake),2058,0.9626,0.9524,-1.0
+TFIDF-LR,"Add ""WASHINGTON (Reuters) -"" (fake)",2058,0.9626,0.8737,-8.9
+TFIDF-LR,"Add "" - The New York Times"" (fake)",2058,0.9626,0.9116,-5.1
+TFIDF-LR,"Add "" - Breitbart"" (fake)",2058,0.9626,0.9159,-4.7
+TFIDF-LR,"Add ""Featured image via Getty Images"" (real)",1942,0.0427,0.2631,22.0
+TFIDF-LR,"Add ""(VIDEO)"" tag (real)",1942,0.0427,0.0577,1.5
+TFIDF-LR,"Empty title, body only (real)",1942,0.0427,0.0494,0.7
+TFIDF-LR,"Empty body, title only (real)",1942,0.0427,0.6571,61.4
+TFIDF-LR-masked,Remove all artefacts (real),1942,0.0654,0.0654,0.0
+TFIDF-LR-masked,Remove all artefacts (fake),2058,0.9509,0.9509,0.0
+TFIDF-LR-masked,"Add ""WASHINGTON (Reuters) -"" (fake)",2058,0.9509,0.948,-0.3
+TFIDF-LR-masked,"Add "" - The New York Times"" (fake)",2058,0.9509,0.9378,-1.3
+TFIDF-LR-masked,"Add "" - Breitbart"" (fake)",2058,0.9509,0.9485,-0.2
+TFIDF-LR-masked,"Add ""Featured image via Getty Images"" (real)",1942,0.0654,0.0958,3.0
+TFIDF-LR-masked,"Add ""(VIDEO)"" tag (real)",1942,0.0654,0.0685,0.3
+TFIDF-LR-masked,"Empty title, body only (real)",1942,0.0654,0.0618,-0.4
+TFIDF-LR-masked,"Empty body, title only (real)",1942,0.0654,0.7745,70.9
+TFIDF-LR-nomissing,Remove all artefacts (real),1942,0.0412,0.069,2.8
+TFIDF-LR-nomissing,Remove all artefacts (fake),2058,0.9616,0.9514,-1.0
+TFIDF-LR-nomissing,"Add ""WASHINGTON (Reuters) -"" (fake)",2058,0.9616,0.8693,-9.2
+TFIDF-LR-nomissing,"Add "" - The New York Times"" (fake)",2058,0.9616,0.9052,-5.6
+TFIDF-LR-nomissing,"Add "" - Breitbart"" (fake)",2058,0.9616,0.9121,-4.9
+TFIDF-LR-nomissing,"Add ""Featured image via Getty Images"" (real)",1942,0.0412,0.2642,22.3
+TFIDF-LR-nomissing,"Add ""(VIDEO)"" tag (real)",1942,0.0412,0.0546,1.3
+TFIDF-LR-nomissing,"Empty title, body only (real)",1942,0.0412,0.0484,0.7
+TFIDF-LR-nomissing,"Empty body, title only (real)",1942,0.0412,0.6117,57.0

@@ -1,0 +1,7 @@
+model,n_missing_test,acc_on_missing,acc_without_missing
+mBERT,81,0.963,0.9883
+DistilBERT,81,0.9753,0.9826
+BanglaBERT,81,0.9259,0.9826
+Bi-LSTM,81,0.9506,0.9599
+LSTM,81,0.9506,0.9206
+RoBERTa,81,0.9877,0.9964

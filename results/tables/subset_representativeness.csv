@@ -1,0 +1,9 @@
+Statistic,Subset_20k,Remaining,Full_WELFake
+share fake (label 1),0.5144,0.5144,0.5144
+"share with ""(Reuters)""",0.2905,0.2968,0.295
+share with empty field,0.0191,0.0184,0.0186
+mean words,549.9463,553.7899,552.7242
+median words,409.0,410.0,410.0
+share of normalised duplicates,0.0368,0.0903,0.1212
+"KS test, word count (D, p)",0.0077,0.359,
+"chi-square, label share (chi2, p)",0.0,1.0,

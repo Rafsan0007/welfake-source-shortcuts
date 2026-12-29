@@ -1,0 +1,15 @@
+Artefact,Real docs (n),Fake docs (n),Real (%),Fake (%),Share of matches that are real,COVID-Constraint (%),FakeNewsNet (%),LIAR (%)
+Reuters dateline,18456,6,52.69,0.02,1.0,0.0,0.0,0.0
+Reuters mention,21643,642,61.79,1.73,0.971,0.0,0.0,0.0
+NYT title suffix,6234,0,17.8,0.0,1.0,0.0,0.0,0.0
+NYT mention,7255,1870,20.71,5.04,0.795,0.14,0.04,0.06
+Breitbart,3357,1370,9.58,3.69,0.71,0.0,0.02,0.0
+21st Century Wire,0,1492,0.0,4.02,0.0,0.0,0.0,0.0
+Featured image credit,1,7918,0.0,21.34,0.0,0.0,0.0,0.0
+Photo / Getty credit,21,8494,0.06,22.89,0.002,0.02,0.0,0.0
+Media tag,125,10742,0.36,28.95,0.012,0.02,0.52,0.0
+Social embed,94,5065,0.27,13.65,0.018,0.0,0.0,0.0
+URL,100,7504,0.29,20.22,0.013,50.6,0.02,0.0
+Twitter handle,2848,7260,8.13,19.57,0.282,17.68,0.02,0.08
+Read more,7,1649,0.02,4.44,0.004,0.18,0.0,0.0
+ANY of the above,31751,23483,90.64,63.29,0.575,59.16,0.62,0.14

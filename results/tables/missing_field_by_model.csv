@@ -1,0 +1,7 @@
+Model,n_missing_in_test,predicted_fake_on_missing,acc_missing,acc_rest
+mBERT,81,0.963,0.963,0.9883
+DistilBERT,81,0.9753,0.9753,0.9826
+BanglaBERT,81,0.9259,0.9259,0.9826
+Bi-LSTM,81,0.9506,0.9506,0.9599
+LSTM,81,0.9506,0.9506,0.9206
+TFIDF-LR,81,0.9877,0.9877,0.9594

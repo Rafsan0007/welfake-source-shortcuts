@@ -1,0 +1,109 @@
+model,probe,n,expected,fake_rate_before,fake_rate_after,flip_pp
+mBERT,Remove all artefacts (real),1942,real → fake?,0.0165,0.1864,17.0
+mBERT,Remove all artefacts (fake),2058,fake → real?,0.9917,0.9908,-0.1
+mBERT,"Add ""WASHINGTON (Reuters) -"" (fake)",2058,fake → real?,0.9917,0.086,-90.6
+mBERT,"Add "" - The New York Times"" (fake)",2058,fake → real?,0.9917,0.0287,-96.3
+mBERT,"Add "" - Breitbart"" (fake)",2058,fake → real?,0.9917,0.0243,-96.7
+mBERT,"Add ""Featured image via Getty Images"" (real)",1942,real → fake?,0.0165,0.0731,5.7
+mBERT,"Add ""(VIDEO)"" tag (real)",1942,real → fake?,0.0165,0.104,8.8
+mBERT,"Empty title, body only (real)",1942,real → fake?,0.0165,0.0757,5.9
+mBERT,"Empty body, title only (real)",1942,real → fake?,0.0165,0.3285,31.2
+DistilBERT,Remove all artefacts (real),1942,real → fake?,0.0294,0.4336,40.4
+DistilBERT,Remove all artefacts (fake),2058,fake → real?,0.9937,0.9947,0.1
+DistilBERT,"Add ""WASHINGTON (Reuters) -"" (fake)",2058,fake → real?,0.9937,0.0151,-97.9
+DistilBERT,"Add "" - The New York Times"" (fake)",2058,fake → real?,0.9937,0.1798,-81.4
+DistilBERT,"Add "" - Breitbart"" (fake)",2058,fake → real?,0.9937,0.2157,-77.8
+DistilBERT,"Add ""Featured image via Getty Images"" (real)",1942,real → fake?,0.0294,0.0803,5.1
+DistilBERT,"Add ""(VIDEO)"" tag (real)",1942,real → fake?,0.0294,0.0917,6.2
+DistilBERT,"Empty title, body only (real)",1942,real → fake?,0.0294,0.0829,5.4
+DistilBERT,"Empty body, title only (real)",1942,real → fake?,0.0294,0.5319,50.3
+BanglaBERT,Remove all artefacts (real),1942,real → fake?,0.0242,0.1601,13.6
+BanglaBERT,Remove all artefacts (fake),2058,fake → real?,0.9869,0.9849,-0.2
+BanglaBERT,"Add ""WASHINGTON (Reuters) -"" (fake)",2058,fake → real?,0.9869,0.0146,-97.2
+BanglaBERT,"Add "" - The New York Times"" (fake)",2058,fake → real?,0.9869,0.033,-95.4
+BanglaBERT,"Add "" - Breitbart"" (fake)",2058,fake → real?,0.9869,0.1001,-88.7
+BanglaBERT,"Add ""Featured image via Getty Images"" (real)",1942,real → fake?,0.0242,0.1056,8.1
+BanglaBERT,"Add ""(VIDEO)"" tag (real)",1942,real → fake?,0.0242,0.0963,7.2
+BanglaBERT,"Empty title, body only (real)",1942,real → fake?,0.0242,0.0572,3.3
+BanglaBERT,"Empty body, title only (real)",1942,real → fake?,0.0242,0.362,33.8
+Bi-LSTM,Remove all artefacts (real),1942,real → fake?,0.0391,0.2085,16.9
+Bi-LSTM,Remove all artefacts (fake),2058,fake → real?,0.9587,0.9534,-0.5
+Bi-LSTM,"Add ""WASHINGTON (Reuters) -"" (fake)",2058,fake → real?,0.9587,0.2323,-72.6
+Bi-LSTM,"Add "" - The New York Times"" (fake)",2058,fake → real?,0.9587,0.501,-45.8
+Bi-LSTM,"Add "" - Breitbart"" (fake)",2058,fake → real?,0.9587,0.465,-49.4
+Bi-LSTM,"Add ""Featured image via Getty Images"" (real)",1942,real → fake?,0.0391,0.1478,10.9
+Bi-LSTM,"Add ""(VIDEO)"" tag (real)",1942,real → fake?,0.0391,0.0947,5.6
+Bi-LSTM,"Empty title, body only (real)",1942,real → fake?,0.0391,0.1601,12.1
+Bi-LSTM,"Empty body, title only (real)",1942,real → fake?,0.0391,0.4104,37.1
+LSTM,Remove all artefacts (real),1942,real → fake?,0.0839,0.1061,2.2
+LSTM,Remove all artefacts (fake),2058,fake → real?,0.9261,0.9223,-0.4
+LSTM,"Add ""WASHINGTON (Reuters) -"" (fake)",2058,fake → real?,0.9261,0.8882,-3.8
+LSTM,"Add "" - The New York Times"" (fake)",2058,fake → real?,0.9261,0.9169,-0.9
+LSTM,"Add "" - Breitbart"" (fake)",2058,fake → real?,0.9261,0.8844,-4.2
+LSTM,"Add ""Featured image via Getty Images"" (real)",1942,real → fake?,0.0839,0.19,10.6
+LSTM,"Add ""(VIDEO)"" tag (real)",1942,real → fake?,0.0839,0.0984,1.4
+LSTM,"Empty title, body only (real)",1942,real → fake?,0.0839,0.0736,-1.0
+LSTM,"Empty body, title only (real)",1942,real → fake?,0.0839,0.3285,24.5
+RoBERTa,Remove all artefacts (real),1942,real → fake?,0.0026,0.1236,12.1
+RoBERTa,Remove all artefacts (fake),2058,fake → real?,0.9951,0.9791,-1.6
+RoBERTa,"Add ""WASHINGTON (Reuters) -"" (fake)",2058,fake → real?,0.9951,0.3552,-64.0
+RoBERTa,"Add "" - The New York Times"" (fake)",2058,fake → real?,0.9951,0.3129,-68.2
+RoBERTa,"Add "" - Breitbart"" (fake)",2058,fake → real?,0.9951,0.519,-47.6
+RoBERTa,"Add ""Featured image via Getty Images"" (real)",1942,real → fake?,0.0026,0.0082,0.6
+RoBERTa,"Add ""(VIDEO)"" tag (real)",1942,real → fake?,0.0026,0.0057,0.3
+RoBERTa,"Empty title, body only (real)",1942,real → fake?,0.0026,0.0288,2.6
+RoBERTa,"Empty body, title only (real)",1942,real → fake?,0.0026,0.6771,67.5
+mBERT-masked,Remove all artefacts (real),1942,real → fake?,0.0288,0.0288,0.0
+mBERT-masked,Remove all artefacts (fake),2058,fake → real?,0.9835,0.9835,0.0
+mBERT-masked,"Add ""WASHINGTON (Reuters) -"" (fake)",2058,fake → real?,0.9835,0.9568,-2.7
+mBERT-masked,"Add "" - The New York Times"" (fake)",2058,fake → real?,0.9835,0.9854,0.2
+mBERT-masked,"Add "" - Breitbart"" (fake)",2058,fake → real?,0.9835,0.9927,0.9
+mBERT-masked,"Add ""Featured image via Getty Images"" (real)",1942,real → fake?,0.0288,0.3738,34.5
+mBERT-masked,"Add ""(VIDEO)"" tag (real)",1942,real → fake?,0.0288,0.1529,12.4
+mBERT-masked,"Empty title, body only (real)",1942,real → fake?,0.0288,0.0417,1.3
+mBERT-masked,"Empty body, title only (real)",1942,real → fake?,0.0288,0.5602,53.1
+DistilBERT-masked,Remove all artefacts (real),1942,real → fake?,0.0175,0.0175,0.0
+DistilBERT-masked,Remove all artefacts (fake),2058,fake → real?,0.9723,0.9723,0.0
+DistilBERT-masked,"Add ""WASHINGTON (Reuters) -"" (fake)",2058,fake → real?,0.9723,0.93,-4.2
+DistilBERT-masked,"Add "" - The New York Times"" (fake)",2058,fake → real?,0.9723,0.9373,-3.5
+DistilBERT-masked,"Add "" - Breitbart"" (fake)",2058,fake → real?,0.9723,0.9636,-0.9
+DistilBERT-masked,"Add ""Featured image via Getty Images"" (real)",1942,real → fake?,0.0175,0.0536,3.6
+DistilBERT-masked,"Add ""(VIDEO)"" tag (real)",1942,real → fake?,0.0175,0.0206,0.3
+DistilBERT-masked,"Empty title, body only (real)",1942,real → fake?,0.0175,0.0082,-0.9
+DistilBERT-masked,"Empty body, title only (real)",1942,real → fake?,0.0175,0.379,36.1
+BanglaBERT-masked,Remove all artefacts (real),1942,real → fake?,0.0556,0.0556,0.0
+BanglaBERT-masked,Remove all artefacts (fake),2058,fake → real?,0.984,0.984,0.0
+BanglaBERT-masked,"Add ""WASHINGTON (Reuters) -"" (fake)",2058,fake → real?,0.984,0.9864,0.2
+BanglaBERT-masked,"Add "" - The New York Times"" (fake)",2058,fake → real?,0.984,0.982,-0.2
+BanglaBERT-masked,"Add "" - Breitbart"" (fake)",2058,fake → real?,0.984,0.9869,0.3
+BanglaBERT-masked,"Add ""Featured image via Getty Images"" (real)",1942,real → fake?,0.0556,0.6807,62.5
+BanglaBERT-masked,"Add ""(VIDEO)"" tag (real)",1942,real → fake?,0.0556,0.1267,7.1
+BanglaBERT-masked,"Empty title, body only (real)",1942,real → fake?,0.0556,0.0443,-1.1
+BanglaBERT-masked,"Empty body, title only (real)",1942,real → fake?,0.0556,0.5227,46.7
+RoBERTa-masked,Remove all artefacts (real),1942,real → fake?,0.0118,0.0118,0.0
+RoBERTa-masked,Remove all artefacts (fake),2058,fake → real?,0.9913,0.9913,0.0
+RoBERTa-masked,"Add ""WASHINGTON (Reuters) -"" (fake)",2058,fake → real?,0.9913,0.8873,-10.4
+RoBERTa-masked,"Add "" - The New York Times"" (fake)",2058,fake → real?,0.9913,0.999,0.8
+RoBERTa-masked,"Add "" - Breitbart"" (fake)",2058,fake → real?,0.9913,1.0,0.9
+RoBERTa-masked,"Add ""Featured image via Getty Images"" (real)",1942,real → fake?,0.0118,0.4444,43.3
+RoBERTa-masked,"Add ""(VIDEO)"" tag (real)",1942,real → fake?,0.0118,0.1524,14.1
+RoBERTa-masked,"Empty title, body only (real)",1942,real → fake?,0.0118,0.0237,1.2
+RoBERTa-masked,"Empty body, title only (real)",1942,real → fake?,0.0118,0.9248,91.3
+Bi-LSTM-masked,Remove all artefacts (real),1942,real → fake?,0.0742,0.0742,0.0
+Bi-LSTM-masked,Remove all artefacts (fake),2058,fake → real?,0.948,0.948,0.0
+Bi-LSTM-masked,"Add ""WASHINGTON (Reuters) -"" (fake)",2058,fake → real?,0.948,0.947,-0.1
+Bi-LSTM-masked,"Add "" - The New York Times"" (fake)",2058,fake → real?,0.948,0.949,0.1
+Bi-LSTM-masked,"Add "" - Breitbart"" (fake)",2058,fake → real?,0.948,0.9543,0.6
+Bi-LSTM-masked,"Add ""Featured image via Getty Images"" (real)",1942,real → fake?,0.0742,0.3244,25.0
+Bi-LSTM-masked,"Add ""(VIDEO)"" tag (real)",1942,real → fake?,0.0742,0.0937,2.0
+Bi-LSTM-masked,"Empty title, body only (real)",1942,real → fake?,0.0742,0.053,-2.1
+Bi-LSTM-masked,"Empty body, title only (real)",1942,real → fake?,0.0742,0.6524,57.8
+LSTM-masked,Remove all artefacts (real),1942,real → fake?,0.0721,0.0721,0.0
+LSTM-masked,Remove all artefacts (fake),2058,fake → real?,0.8844,0.8844,0.0
+LSTM-masked,"Add ""WASHINGTON (Reuters) -"" (fake)",2058,fake → real?,0.8844,0.8839,-0.0
+LSTM-masked,"Add "" - The New York Times"" (fake)",2058,fake → real?,0.8844,0.8819,-0.2
+LSTM-masked,"Add "" - Breitbart"" (fake)",2058,fake → real?,0.8844,0.8795,-0.5
+LSTM-masked,"Add ""Featured image via Getty Images"" (real)",1942,real → fake?,0.0721,0.105,3.3
+LSTM-masked,"Add ""(VIDEO)"" tag (real)",1942,real → fake?,0.0721,0.0767,0.5
+LSTM-masked,"Empty title, body only (real)",1942,real → fake?,0.0721,0.0644,-0.8
+LSTM-masked,"Empty body, title only (real)",1942,real → fake?,0.0721,0.4207,34.9

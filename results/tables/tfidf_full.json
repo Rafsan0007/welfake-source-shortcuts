@@ -1,0 +1,1 @@
+{"Model": "TF-IDF + LR (full WELFake)", "n_train": 64777, "C": 64, "Accuracy": 0.9673, "Precision": 0.9716, "Recall": 0.9645, "F1": 0.9681, "AUC": 0.9956, "MCC": 0.9345, "AUC COVID-Constraint": 0.3817, "AUC FakeNewsNet": 0.5147, "AUC LIAR": 0.538}

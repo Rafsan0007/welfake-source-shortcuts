@@ -1,0 +1,7 @@
+Model (masked),"Top tokens by mean LIME weight (+ = fake, - = real)"
+BanglaBERT-masked,"just (+0.099), 2016 (+0.095), friday (-0.079), have (+0.079), is (+0.075), us (+0.056), by (+0.055),..."
+Bi-LSTM-masked,"friday (-0.142), gun (+0.117), us (+0.094), 2016 (+0.093), presidential (-0.085), t (+0.084), a (-0...."
+DistilBERT-masked,"friday (-0.236), said (-0.108), in (-0.104), on (-0.094), u (-0.087), 2016 (+0.079), tuesday (-0.072..."
+LSTM-masked,"us (+0.121), u (-0.117), at (-0.107), monday (-0.105), thursday (-0.088), said (-0.079), in (-0.077)..."
+RoBERTa-masked,"friday (-0.234), sunday (-0.219), tuesday (-0.202), said (-0.152), monday (-0.138), in (-0.137), a (..."
+mBERT-masked,"u (-0.093), friday (-0.092), mr (-0.087), clinton (+0.065), said (-0.065), s (-0.063), of (-0.059), ..."

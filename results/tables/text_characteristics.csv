@@ -1,0 +1,5 @@
+Dataset,n,fake_share,mean_words,median_words,p90_words,share_le_30_words,token_OOV_vs_RNN_vocab,top5k_vocab_jaccard_vs_WELFake,JS_divergence_vs_WELFake_bits,uppercase_char_share,share_URL,share_handle_or_hashtag,share_digits,share_Reuters_marker,median_mBERT_subwords,share_truncated_at_128,most_over-represented_words_vs_WELFake
+WELFake (test),4000,0.514,546.5,406,1132,0.027,0.0422,0.855,0.0065,0.0667,0.058,0.16,0.839,0.289,562,0.909,"pitsiladis, shenkman, bekele, ceres, chavin, mcg, q4, pantano"
+COVID-Constraint,5000,0.5,27.0,24,44,0.618,0.1527,0.38,0.2689,0.0988,0.506,0.415,0.79,0.0,62,0.005,"covid, coronavirus, covid19, indiafightscorona, coronavirusupdates, mohfw"
+FakeNewsNet,5000,0.5,11.2,11,16,0.999,0.1745,0.285,0.3359,0.1628,0.0,0.003,0.162,0.0,19,0.0,"khloe, stefani, disick, theroux, selena, pattinson, aniston, markle's"
+LIAR,5000,0.5,17.7,16,28,0.934,0.0312,0.456,0.1715,0.0468,0.0,0.002,0.379,0.0,24,0.0,"weve, theyre, theres, youre, ive, thats, didnt, doesnt"

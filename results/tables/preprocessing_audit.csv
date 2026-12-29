@@ -1,0 +1,16 @@
+Check,Value
+rows,72134.0
+empty title,558.0
+empty body,783.0
+empty title or body,1341.0
+empty-field rows labelled fake,1340.0
+"exact duplicate rows (title+body, after the first)",8456.0
+"normalised duplicate rows (lower-case, punctuation removed)",8745.0
+duplicate groups with conflicting labels,0.0
+20k subset: normalised duplicates inside the subset,736.0
+test articles whose normalised text also occurs in train,196.0
+val articles whose normalised text also occurs in train,87.0
+rows with non-ASCII characters (%),69.44
+rows with a URL (%),6.8
+rows with an @handle (%),14.01
+median words per article,410.0

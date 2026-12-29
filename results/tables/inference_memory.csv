@@ -1,0 +1,7 @@
+model,latency_ms_bs1,throughput_docs_s_bs128,infer_peak_GiB,params_M
+mBERT,15.9,375,4.2,177.9
+DistilBERT,10.1,531,4.07,67.0
+BanglaBERT,16.2,352,4.2,110.6
+RoBERTa,16.1,391,4.2,124.6
+Bi-LSTM,12.0,1764,3.9,2.1
+LSTM,4.2,1894,3.83,2.1

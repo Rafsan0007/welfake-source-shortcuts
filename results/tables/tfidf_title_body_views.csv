@@ -1,0 +1,7 @@
+model,view,AUC,acc
+TFIDF-LR,title only,0.911,0.6763
+TFIDF-LR,body only,0.99,0.953
+TFIDF-LR-masked,title only,0.8918,0.6188
+TFIDF-LR-masked,body only,0.9838,0.9393
+TFIDF-LR-nomissing,title only,0.9117,0.695
+TFIDF-LR-nomissing,body only,0.9899,0.9533

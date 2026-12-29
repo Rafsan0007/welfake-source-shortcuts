@@ -1,0 +1,25 @@
+model,view,AUC,acc
+mBERT,title only,0.9677,0.8355
+mBERT,body only,0.9395,0.8075
+DistilBERT,title only,0.866,0.7212
+DistilBERT,body only,0.9914,0.9475
+BanglaBERT,title only,0.9647,0.818
+BanglaBERT,body only,0.9534,0.819
+Bi-LSTM,title only,0.893,0.7718
+Bi-LSTM,body only,0.9428,0.8798
+LSTM,title only,0.8611,0.7645
+LSTM,body only,0.9669,0.921
+RoBERTa,title only,0.9784,0.9223
+RoBERTa,body only,0.9988,0.988
+mBERT-masked,title only,0.945,0.7235
+mBERT-masked,body only,0.9309,0.7963
+DistilBERT-masked,title only,0.895,0.7865
+DistilBERT-masked,body only,0.9934,0.9587
+BanglaBERT-masked,title only,0.9315,0.7362
+BanglaBERT-masked,body only,0.9492,0.857
+RoBERTa-masked,title only,0.8892,0.7525
+RoBERTa-masked,body only,0.9984,0.9832
+Bi-LSTM-masked,title only,0.845,0.6687
+Bi-LSTM-masked,body only,0.978,0.9283
+LSTM-masked,title only,0.8249,0.728
+LSTM-masked,body only,0.9643,0.903

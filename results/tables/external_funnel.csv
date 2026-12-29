@@ -1,0 +1,18 @@
+Step,FakeNewsNet,LIAR,COVID-Constraint
+raw rows,23196,12836,10700
+files,FakeNewsNet.csv,"test.tsv, train.tsv, valid.tsv","Constraint_Test.csv, Constraint_Train.csv, Constraint_Val.csv"
+valid binary label,23196,8090,10700
+label rule,"real=1 -> 0 (real), real=0 -> 1 (fake)",pants-fire/false -> fake; mostly-true/true -> real; half-true/barely-true dropped,"fake -> 1, real -> 0"
+label counts (fake/real),5755/17441,3561/4529,5100/5600
+> 10 characters,23128,8090,10700
+after exact de-duplication,21677,8072,10699
+removed: matches a WELFake title,2,0,0
+available fake/real,5241/16434,3547/4525,5100/5599
+final balanced sample,5000,5000,5000
+identical to the NB2 file used by all models,True,True,True
+label half-true,nan,2638.0,nan
+label false,nan,2511.0,nan
+label mostly-true,nan,2466.0,nan
+label barely-true,nan,2108.0,nan
+label true,nan,2063.0,nan
+label pants-fire,nan,1050.0,nan
